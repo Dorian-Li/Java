@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context https://www.springframework.org/schema/context/spring-context.xsd">
+
+
+        <!--    1. 导入spring坐标-->
+        <!--    2. 配置bean， id属性为bean的名字，class属性为bean的类型-->
+<!--    <bean id = "bookDao" class="com.itheima.dao.impl.BookDaoImpl">-->
+
+        <!--方式一：构造方法实例化bean-->
+<!--        <bean id = "bookDao" class="com.itheima.dao.impl.BookDaoImpl">-->
+        <!--方式二：静态工厂实例化bean-->
+<!--        <bean id = "bookDao" class="com.itheima.factory.BookFactory" factory-method="getBookDao">-->
+        <!--方式三：实例工厂实例化bean-->
+<!--        <bean id = "bookDao" factory-bean="bookFactory" factory-method="getBookDao">-->
+        <!--方式四：工厂方法(FactoryBean)实例化bean-->
+<!--        <bean id = "bookDao" class="com.itheima.factory.BookFactoryBean">-->
+
+
+<!--        <bean id="bookService" class="com.itheima.service.impl.BookServiceImpl" autowire="byType">  自动装配Bean  -->
+
+<!--<bean id="bookDao" class="com.itheima.dao.impl.BookDaoImpl"/>-->
+<!--        <property name="array">-->
+<!--                <array>-->
+<!--                        <value>1</value>-->
+<!--                        <value>2</value>-->
+<!--                        <value>3</value>-->
+<!--                </array>-->
+<!--        </property>-->
+<!--        <property name="list">-->
+<!--                <list>-->
+<!--                        <value>abc</value>-->
+<!--                        <value>dfg</value>-->
+<!--                        <value>asr</value>-->
+<!--                </list>-->
+<!--        </property>-->
+<!--        <property name="set">-->
+<!--                <set>-->
+<!--                        <value>abc</value>-->
+<!--                        <value>dfg</value>-->
+<!--                        <value>asr</value>-->
+<!--                        <value>asr</value> &lt;!&ndash; 集合中不能有重复的元素&ndash;&gt;-->
+<!--                </set>-->
+<!--        </property>-->
+<!--        <property name="map">-->
+<!--                <map>-->
+<!--                        <entry key="1" value="abc"/>-->
+<!--                        <entry key="2" value="dfg"/>-->
+<!--                        <entry key="3" value="asr"/>-->
+<!--                </map>-->
+<!--        </property>-->
+<!--        <property name="properties">-->
+<!--                <props>-->
+<!--                        <prop key="1">abc</prop>-->
+<!--                        <prop key="2">dfg</prop>-->
+<!--                        <prop key="3">asr</prop>-->
+<!--                </props>-->
+<!--        </property>-->
+<!--</bean>-->
+
+
+
+
+</beans>
