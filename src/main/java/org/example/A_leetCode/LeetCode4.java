@@ -8,7 +8,7 @@ public class LeetCode4 {
         LeetCode4 solution = new LeetCode4();
 
         // 测试用例1：普通含零数组
-        int[] test1 = {0, 0, 1, 0, 0, 1,0,0,0};
+        int[] test1 = {0, 0, 1, 0, 0, 1,0,1,0};
         solution.moveZeroes(test1);
         System.out.println("Test1结果: " + Arrays.toString(test1));
     }
